@@ -1,6 +1,6 @@
-#How To Make It
+# How To Make It
 
-First of all, all works are based on [debootstrap](https://wiki.debian.org/Debootstrap) and on windows 10 by using VMware.
+## First of all, all works are based on [debootstrap](https://wiki.debian.org/Debootstrap) and on windows 10 by using VMware.
 
 
 ***
