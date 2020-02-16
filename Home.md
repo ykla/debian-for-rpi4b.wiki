@@ -4,4 +4,4 @@ First of all, all works are based on [debootstrap](https://wiki.debian.org/Deboo
 
 
 ***
-* Add two partitions on for your SD card: 256M of Fat 32 and others of Ext 4(1G is enough). On windows, you can use [diskgenius](http://www.diskgenius.com) it.
+* Add two partitions on for your SD card: 256M of Fat 32 and others of Ext 4(1G is enough). On windows, you can use [diskgenius](http://www.diskgenius.com) do it.
